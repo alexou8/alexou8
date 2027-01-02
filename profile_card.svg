@@ -20,8 +20,8 @@
 <text x="440" y="190" font-size="13.5" fill="#0c0b0e" text-anchor="end">Computer Science (BCS)</text>
 <line x1="99.12" y1="186" x2="248.35" y2="186" stroke="#55525a" stroke-width="1.4" opacity="0.6" stroke-dasharray="1 5" stroke-linecap="round"/>
 <text x="32" y="215" font-size="13.5" fill="#5a0a10">Writing code</text>
-<text x="440" y="215" font-size="13.5" fill="#0c0b0e" text-anchor="end">5 years, 4 months, 0 days</text>
-<line x1="140.63" y1="211" x2="223.44" y2="211" stroke="#55525a" stroke-width="1.4" opacity="0.6" stroke-dasharray="1 5" stroke-linecap="round"/>
+<text x="440" y="215" font-size="13.5" fill="#0c0b0e" text-anchor="end">5 years, 4 months, 1 day</text>
+<line x1="140.63" y1="211" x2="231.74" y2="211" stroke="#55525a" stroke-width="1.4" opacity="0.6" stroke-dasharray="1 5" stroke-linecap="round"/>
 <text x="480" y="165" font-size="13.5" fill="#5a0a10">Repos</text>
 <text x="888" y="165" font-size="13.5" fill="#0c0b0e" text-anchor="end">26</text>
 <line x1="530.51" y1="161" x2="862.39" y2="161" stroke="#55525a" stroke-width="1.4" opacity="0.6" stroke-dasharray="1 5" stroke-linecap="round"/>
@@ -70,21 +70,21 @@
 <rect x="60.67" y="436" width="24.67" height="5" fill="#f1c9cc"/>
 <rect x="89.33" y="436" width="24.67" height="5" fill="#f1c9cc"/>
 <rect x="118" y="436" width="24.67" height="5" fill="#f1c9cc"/>
-<rect x="146.67" y="432.93" width="24.67" height="8.07" fill="#f1c9cc"/>
+<rect x="146.67" y="434.48" width="24.67" height="6.52" fill="#f1c9cc"/>
 <rect x="175.33" y="436" width="24.67" height="5" fill="#f1c9cc"/>
 <rect x="204" y="436" width="24.67" height="5" fill="#f1c9cc"/>
-<rect x="232.67" y="435.19" width="24.67" height="5.81" fill="#f1c9cc"/>
+<rect x="232.67" y="436" width="24.67" height="5" fill="#f1c9cc"/>
 <rect x="261.33" y="436" width="24.67" height="5" fill="#f1c9cc"/>
 <rect x="290" y="436" width="24.67" height="5" fill="#f1c9cc"/>
 <rect x="318.67" y="436" width="24.67" height="5" fill="#f1c9cc"/>
-<rect x="347.33" y="435.5" width="24.67" height="5.5" fill="#f1c9cc"/>
+<rect x="347.33" y="436" width="24.67" height="5" fill="#f1c9cc"/>
 <rect x="376" y="436" width="24.67" height="5" fill="#f1c9cc"/>
 <rect x="404.67" y="436" width="24.67" height="5" fill="#f1c9cc"/>
 <rect x="433.33" y="436" width="24.67" height="5" fill="#f1c9cc"/>
 <rect x="462" y="438" width="24.67" height="3" fill="#e4e0da"/>
 <rect x="490.67" y="436" width="24.67" height="5" fill="#f1c9cc"/>
 <rect x="519.33" y="436" width="24.67" height="5" fill="#f1c9cc"/>
-<rect x="548" y="436" width="24.67" height="5" fill="#f1c9cc"/>
+<rect x="548" y="438" width="24.67" height="3" fill="#e4e0da"/>
 <rect x="576.67" y="436" width="24.67" height="5" fill="#f1c9cc"/>
 <rect x="605.33" y="436" width="24.67" height="5" fill="#f1c9cc"/>
 <rect x="634" y="436" width="24.67" height="5" fill="#f1c9cc"/>
@@ -93,11 +93,11 @@
 <rect x="720" y="438" width="24.67" height="3" fill="#e4e0da"/>
 <rect x="748.67" y="436" width="24.67" height="5" fill="#f1c9cc"/>
 <rect x="777.33" y="436" width="24.67" height="5" fill="#f1c9cc"/>
-<rect x="806" y="433.91" width="24.67" height="7.09" fill="#f1c9cc"/>
+<rect x="806" y="435.48" width="24.67" height="5.52" fill="#f1c9cc"/>
 <rect x="834.67" y="395" width="24.67" height="46" fill="#a3121c"/>
-<rect x="863.33" y="404.05" width="24.67" height="36.95" fill="#a3121c"/>
-<text x="32" y="463" font-size="12.5" fill="#55525a">9,357 contributions in the last year  ·  1 day streak (best 111)</text>
+<rect x="863.33" y="425.95" width="24.67" height="15.05" fill="#d8737b"/>
+<text x="32" y="463" font-size="12.5" fill="#55525a">9,357 contributions in the last year  ·  0 day streak (best 111)</text>
 <line x1="32" y1="479" x2="888" y2="479" stroke="#cfcbc6" stroke-width="1" opacity="0.8"/>
-<text x="32" y="501" font-size="11.5" fill="#55525a">updated 2027-01-01 11:59 UTC</text>
+<text x="32" y="501" font-size="11.5" fill="#55525a">updated 2027-01-02 10:58 UTC</text>
 <text x="888" y="501" font-size="11.5" fill="#55525a" text-anchor="end">refreshed daily by GitHub Actions</text>
 </svg>
